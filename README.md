@@ -34,24 +34,6 @@ Unlike traditional prediction systems, LoanIQ provides probability-based insight
 
 ---
 
-# 🖥️ Application Preview
-
-> ### Home Screen
-
-<p align="center">
-<img src="images/home.png" width="900">
-</p>
-
-> ### Prediction Result
-
-<p align="center">
-<img src="images/result.png" width="900">
-</p>
-
-*(Replace these images with your own screenshots.)*
-
----
-
 # 🛠 Tech Stack
 
 | Category | Technologies |
